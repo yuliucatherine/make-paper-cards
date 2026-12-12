@@ -1,0 +1,4 @@
+interface:
+  display_name: "Empirical Finance Paper Cards"
+  short_description: "Bilingual paper cards for finance PhD seminars"
+  default_prompt: "Use $make-paper-cards to read this empirical corporate finance paper and create matched Chinese and English slide decks and Markdown cards for replication planning."
