@@ -1,0 +1,6 @@
+.build/
+.codex-finalizer/
+node_modules/
+validation/
+/*.zip
+__pycache__/
